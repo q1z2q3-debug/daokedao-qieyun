@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "引用本书请用下列格式。"
+title: "润泽说 道可道之切韻"
+version: "0.1.1"
+date-released: "2026-12-14"
+authors:
+  - family-names: "乔"
+    given-names: "忠"
+    alias: "润泽（Runze）"
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/q1z2q3-debug/daokedao-qieyun"
+url: "https://q1z2q3-debug.github.io/daokedao-qieyun/"
+abstract: "唐王仁昫《刊谬补缺切韵》（王三）通释：五卷百九十四韵，逐韵一课；底本数据 nk2028/qieyun-data。"

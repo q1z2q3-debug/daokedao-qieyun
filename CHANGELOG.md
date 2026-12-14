@@ -1,3 +1,9 @@
+## v0.1.1 追加　首版安卓包（2026-12-14）
+
+- `daokedao-qieyun-v0.1.1.apk`（6.70 MB），包名 `com.runze.daokedaoqieyun`，versionCode 1001；统一证书重签。
+- 五门核：label「道可道之切韻」、dex 类名 30 处命中、无占位符、断链 0、57 课全在、v1/v2/v3 全 true。
+- 站内加下载块（`apk_block` 文件名已改切韵），`docs/dl/SHA256SUMS.txt` 同步。
+
 # 变更记录
 
 ## v0.1.1　开卷：导读三＋平声五十四（2026-12-14）

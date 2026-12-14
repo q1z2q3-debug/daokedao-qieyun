@@ -161,7 +161,7 @@ def build_pages(cnt, chs):
 
 
 def apk_block(ver):
-    name = 'daokedao-yunbu-v%s.apk' % ver
+    name = 'daokedao-qieyun-v%s.apk' % ver
     path = os.path.join(DOCS, 'dl', name)
     if not os.path.exists(path):
         return ''
